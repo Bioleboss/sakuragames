@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <defs>
+    <path id="p" d="M0 -10 C6 -10 9 -4 7 2 C5 7 2 10 0 12 C-2 10 -5 7 -7 2 C-9 -4 -6 -10 0 -10 Z M-2 -10 L0 -6 L2 -10 Z"/>
+  </defs>
+  <g fill="#f0b9cb" opacity=".55">
+    <use href="#p" transform="translate(40 50) rotate(20) scale(1.1)"/>
+    <use href="#p" transform="translate(210 30) rotate(-35) scale(.8)"/>
+    <use href="#p" transform="translate(130 140) rotate(70)"/>
+    <use href="#p" transform="translate(280 170) rotate(10) scale(1.2)"/>
+    <use href="#p" transform="translate(60 230) rotate(-60) scale(.9)"/>
+    <use href="#p" transform="translate(190 270) rotate(40) scale(.7)"/>
+  </g>
+  <g fill="#e9a3bb" opacity=".35">
+    <use href="#p" transform="translate(250 100) rotate(120) scale(.6)"/>
+    <use href="#p" transform="translate(100 300) rotate(200) scale(.6)"/>
+    <use href="#p" transform="translate(20 140) rotate(150) scale(.5)"/>
+  </g>
+</svg>
